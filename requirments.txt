@@ -1,0 +1,27 @@
+# KYC Pipeline — Core Dependencies
+# Install with: pip install -r requirements.txt
+
+# Face mesh & landmark tracking (active liveness)
+mediapipe>=0.10.0
+
+# SOTA face recognition — ArcFace (face match)
+insightface>=0.7.3
+
+# ONNX runtime for InsightFace model inference
+onnxruntime>=1.16.0        # CPU only
+# onnxruntime-gpu>=1.16.0  # uncomment if you have CUDA GPU
+
+# Computer vision
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Silent-Face-Anti-Spoofing — NOT a pip package.
+# Clone manually:
+#   git clone https://github.com/minivision-ai/Silent-Face-Anti-Spoofing.git silent_face
+# Then install its deps:
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Utilities
+scipy>=1.11.0

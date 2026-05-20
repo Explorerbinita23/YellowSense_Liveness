@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# InsightFace downloaded models
+~/.insightface/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+saved_logs/
+
+# IDE
+.vscode/
+.idea/
